@@ -1,0 +1,63 @@
+<form action="#" method="post">
+
+  <h1>Gamer Profile Form</h1>
+
+    <!-- Name -->
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="name" required>
+
+  <!-- Username / Gamertag -->
+  <label for="gamertag">Username / Gamertag:</label>
+  <input type="text" id="gamertag" name="gamertag" required>
+
+  <!-- Email -->
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" required>
+
+  <!-- Age Range -->
+  <label for="age">Age Range:</label>
+  <select id="age" name="age">
+    <option value="under13">Under 13</option>
+    <option value="13-17">13–17</option>
+    <option value="18-24">18–24</option>
+    <option value="25-34">25–34</option>
+    <option value="35plus">35+</option>
+  </select>
+
+  <!-- Favorite Game -->
+  <label for="favorite">Favorite Game:</label>
+  <input type="text" id="favorite" name="favorite">
+
+  <!-- Top 3 Games -->
+  <label for="top3">Top 3 Games:</label>
+  <textarea id="top3" name="top3" rows="3" placeholder="List your top 3 games"></textarea>
+
+  <!-- Skill Range -->
+  <fieldset>
+    <legend>Skill Range:</legend>
+
+    <label>
+      <input type="radio" name="skill" value="casual">
+      Casual
+    </label>
+
+    <label>
+      <input type="radio" name="skill" value="intermediate">
+      Intermediate
+    </label>
+
+    <label>
+      <input type="radio" name="skill" value="competitive">
+      Competitive
+    </label>
+
+    <label>
+      <input type="radio" name="skill" value="pro">
+      Professional
+    </label>
+  </fieldset>
+
+  <!-- Submit -->
+  <button type="submit">Submit Profile</button>
+
+</form>
